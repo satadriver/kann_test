@@ -51,6 +51,7 @@
 #define KAD_POOL       0x4
 #define KAD_SHARE_RNG  0x10 /* with this flag on, different time step shares the same RNG status after unroll */
 
+//kad_op_list
 #define kad_is_back(p)  ((p)->flag & KAD_VAR)
 #define kad_is_ext(p)   ((p)->n_child == 0)
 #define kad_is_var(p)   (kad_is_ext(p) && kad_is_back(p))

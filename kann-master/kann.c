@@ -141,6 +141,9 @@ void kann_delete(kann_t *a)
 
 static void kann_switch_core(kann_t *a, int is_train)
 {
+	//12 = kad_op_select 
+	//2 = kad_op_mul
+	//kad_op_list
 	int i;
 	for (i = 0; i < a->n; ++i)
 		if (a->v[i]->op == 12 && a->v[i]->n_child == 2)
@@ -226,6 +229,7 @@ void kann_rnn_end(kann_t *a)
 
 static int kann_class_error_core(const kann_t *ann, int *base)
 {
+	//kad_op_list
 	int i, j, k, m, n, off, n_err = 0;
 	for (i = 0, *base = 0; i < ann->n; ++i) {
 		kad_node_t *p = ann->v[i];

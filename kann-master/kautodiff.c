@@ -19,6 +19,7 @@ typedef struct {
 
 static inline kad_node_t *kad_new_core(int n_d, int op, int n_child)
 {
+	//kad_op_list
 	kad_node_t *s;
 	if (n_d >= KAD_MAX_DIM) return 0;
 	s = (kad_node_t*)calloc(1, sizeof(kad_node_t));
@@ -83,6 +84,9 @@ static inline kad_node_t *kad_finalize_node(kad_node_t *s) /* a helper function 
 
 static inline kad_node_t *kad_op2_core(int op, kad_node_t *x, kad_node_t *y)
 {
+	if(op == 12)
+		printf("kad_op2_core: kad_switch\n");
+
 	kad_node_t *s;
 	s = kad_new_core(0, op, 2);
 	s->child[0] = x, s->child[1] = y;

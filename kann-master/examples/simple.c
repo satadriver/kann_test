@@ -14,8 +14,16 @@
 #include <Windows.h>
 
 
+void test() {
+	int k = !!0;
+	int m = !!1111;
+	return;
+}
+
 int main(void)
 {
+	test();
+
 	int i, k, max_bit = 20, n_samples = 30000, mask = (1 << max_bit) - 1, n_err, max_k;
 	float** x, ** y, max, * x1;
 	kad_node_t* t;
@@ -47,14 +55,6 @@ int main(void)
 		for (k = c = 0; k < max_bit; ++k)
 			x1[k] = (float)(a >> k & 1), c += (a >> k & 1);
 		y1 = kann_apply1(ann, x1);
-		for (int i = 0; i < max_bit + 1; ++i) {
-			//printf("y1[%d]:%f\r\n", i, y1[i]);
-		}
-		int v = (int)y1[c];
-		if (v == 0) {
-			//printf("Truth: %d; Predicted: %lf\r\n", c, y1[c]);
-		}
-
 		for (k = 0, max_k = -1, max = -1.0f; k <= max_bit; ++k) // find the max
 			if (max < y1[k])
 				max = y1[k], max_k = k;

@@ -1,19 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <LocalDebuggerCommandArguments>-o mnist-cnn.kan kann-master/examples/kann-data/mnist-train-x.knd kann-master/examples/kann-data/mnist-train-y.knd</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArguments>-o rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt </LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
-    <LocalDebuggerCommandArguments>-o mnist-cnn.kan kann-master/examples/kann-data/mnist-train-x.knd kann-master/examples/kann-data/mnist-train-y.knd</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArguments>-o rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt </LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
-    <LocalDebuggerCommandArguments>-o mnist-cnn.kan kann-master/examples/kann-data/mnist-train-x.knd kann-master/examples/kann-data/mnist-train-y.knd</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArguments>-o rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt </LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
-    <LocalDebuggerCommandArguments>-o mnist-cnn.kan kann-master/examples/kann-data/mnist-train-x.knd kann-master/examples/kann-data/mnist-train-y.knd</LocalDebuggerCommandArguments>
+    <LocalDebuggerCommandArguments>-o rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt </LocalDebuggerCommandArguments>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
 </Project>

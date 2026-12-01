@@ -127,6 +127,13 @@ static void train(kann_t *ann, bit_data_t *d, float lr, int mini_size, int max_e
 	free(y); free(x); free(r); free(shuf);
 }
 
+
+//train command in debugger mode
+// -o rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt 
+//test command in debugger mode
+// -A -i rnn_model -t 1 kann-master/examples/kann-data/mul100.train.txt 
+
+
 int main(int argc, char *argv[])
 {
 	int i, c, seed = 11, n_h_layers = 1, n_h_neurons = 64, mini_size = 64, max_epoch = 30, to_apply = 0, norm = 1, n_threads = 1;
